@@ -8,3 +8,5 @@ There are two type of nested classes in java.
     * Anonymous Inner class 
 
 
+### Advantages : Increase encapsulation
+
