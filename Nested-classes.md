@@ -7,6 +7,7 @@ There are two type of nested classes in java.
 - Non static nested class(Inner class) :  Non static classes are further divided into two types
     * Inner class
     * Anonymous Inner class 
+
 Inner class can access non static member of outer class.
 
 
