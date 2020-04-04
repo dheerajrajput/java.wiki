@@ -1,4 +1,4 @@
-**Nested classes**
+#### Nested classes
 
 There are two type of nested classes in java.
 
@@ -8,5 +8,5 @@ There are two type of nested classes in java.
     * Anonymous Inner class 
 
 
-### Advantages : Increase encapsulation
+#### Advantages : Increase encapsulation
 
