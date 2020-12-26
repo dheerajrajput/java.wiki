@@ -3,7 +3,10 @@
 
 ### Creating and destroying Objects
 
-* Static factor methods instead of constructors
+* Static factor methods instead of constructors :
+  Pros :
+  - Can return object of sub type  ()
+  
 * Builder Pattern
 * Sigleton 
 * Private Constructor
