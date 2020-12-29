@@ -11,6 +11,7 @@ JMV initialize the instant fields after calling the parent constructor, so if yo
 ## Singleton
 
 Question -1 How many ways are there to create object of class?
+
 Answer -1 :
 
 - Constructor
