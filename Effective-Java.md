@@ -9,6 +9,7 @@
     - Can return object of sub type and you cannot return object of sub type from the constructor(tested)
     - Can cache object and returns the same, does not need to create a new object each time.
     - you can give meaning full name
+
 Pros :
     - Can return object of sub type and you cannot return object of sub type from the constructor(tested)
     - Can cache object and returns the same, does not need to create a new object each time.
