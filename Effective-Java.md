@@ -11,8 +11,8 @@
   ->  you can give meaning full name
  
  Cons : 
-   - can not subclass class with only static methods and private constructor
-   - static methods do not stand out as constructors  
+   ->  can not subclass class with only static methods and private constructor
+   ->  static methods do not stand out as constructors  
 
   
 * Builder Pattern 
