@@ -17,7 +17,8 @@
 
    Pros: We use it when the number of parameters are more and cannot be handle using the constructor.
 
-* Sigleton 
+* Sigleton  : Use ENUM to create singleton, provide in-build protection against the seriliazation, new constructor, inheritance and reflection 
+
 * Private Constructor
 * Unnecessary Objects
 * Avoid finalizers
