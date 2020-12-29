@@ -14,7 +14,9 @@
    - static methods do not stand out as constructors  
 
   
-* Builder Pattern
+* Builder Pattern 
+   Pros: We use it when the number of parameters are more and cannot be handle using the constructor.
+
 * Sigleton 
 * Private Constructor
 * Unnecessary Objects
