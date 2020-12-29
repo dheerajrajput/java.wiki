@@ -14,6 +14,7 @@
 
   
 * Builder Pattern 
+
    Pros: We use it when the number of parameters are more and cannot be handle using the constructor.
 
 * Sigleton 
