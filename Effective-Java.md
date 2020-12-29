@@ -10,7 +10,7 @@
   - Can cache object and returns the same, does not need to create a new object each time.
   - you can give meaning full name
  
- Cons: 
+ Cons : 
    - can not subclass class with only static methods and private constructor
    - static methods do not stand out as constructors  
 
