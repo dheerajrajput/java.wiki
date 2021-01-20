@@ -18,6 +18,7 @@ Answer -1 :
 - Reflection
 - Seriliazation
 - Inheritance
+- Clone
 
 
 
