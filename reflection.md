@@ -1,5 +1,5 @@
 ## Different ways to get the class class object?
-```
+```java
 //There are three ways to get the class object
 //1- use class name
  Class c1 = TestingReflection.class;
