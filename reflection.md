@@ -12,3 +12,38 @@
 ## What is class class object?
 
 Class class is a special class in java. There is no constructor in this class and it's being created by JVM when we load the class in JVM. so when class loader load the class, JVM creates the class class object for the respective class and you can access it using class name.
+
+#Fields 
+
+## How to access public, private and protected fields of a class?
+```java
+System.out.println(Arrays.asList(c1.getDeclaredFields()));
+```
+
+## how to access only public fields of current class (not inherited class)
+```java
+for (Field field : c1.getDeclaredFields()) {
+            if (Modifier.isPublic(field.getModifiers()))
+                System.out.println(field + "is public");
+            if (Modifier.isPrivate(field.getModifiers()))
+                System.out.println(field + "is private");
+            if (Modifier.isProtected(field.getModifiers()))
+                System.out.println(field + "is protected");
+}
+```
+
+## how to access private field of super class?
+
+```java
+//Getting fields of super class.
+Class c = SameThing.class;
+Class s = c.getSuperclass();
+//Getting public/protected/private fields of this class
+for (Field field : s.getDeclaredFields()) {
+   if (Modifier.isPrivate(field.getModifiers()))
+         System.out.println(field + " is private");
+   }
+```
+
+
+
