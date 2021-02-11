@@ -1,4 +1,4 @@
-## Different ways to get the class class object?
+### Different ways to get the class class object?
 ```java
 //There are three ways to get the class object
 //1- using class name
@@ -9,18 +9,18 @@
  Class c3 = Class.forName("org.data.structure.TestingReflection");
 ```
 
-## What is class class object?
+### What is class class object?
 
 Class class is a special class in java. There is no constructor in this class and it's being created by JVM when we load the class in JVM. so when class loader load the class, JVM creates the class class object for the respective class and you can access it using class name.
 
-#Fields 
+##Fields 
 
-## How to access public, private and protected fields of a class?
+### How to access public, private and protected fields of a class?
 ```java
 System.out.println(Arrays.asList(c1.getDeclaredFields()));
 ```
 
-## how to access only public fields of current class (not inherited class)
+### how to access only public fields of current class (not inherited class)
 ```java
 for (Field field : c1.getDeclaredFields()) {
             if (Modifier.isPublic(field.getModifiers()))
@@ -32,7 +32,7 @@ for (Field field : c1.getDeclaredFields()) {
 }
 ```
 
-## how to access private field of super class?
+### how to access private field of super class?
 
 ```java
 //Getting fields of super class.
