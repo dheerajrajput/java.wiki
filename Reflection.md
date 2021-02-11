@@ -20,7 +20,7 @@ Class class is a special class in java. There is no constructor in this class an
 System.out.println(Arrays.asList(c1.getDeclaredFields()));
 ```
 
-### how to access only public fields of current class (not inherited class)
+### How to access only public fields of current class (not inherited class)
 ```java
 for (Field field : c1.getDeclaredFields()) {
             if (Modifier.isPublic(field.getModifiers()))
@@ -32,7 +32,7 @@ for (Field field : c1.getDeclaredFields()) {
 }
 ```
 
-### how to access private field of super class?
+### How to access private field of super class?
 
 ```java
 //Getting fields of super class.
