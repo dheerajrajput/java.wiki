@@ -13,7 +13,7 @@
 
 Class class is a special class in java. There is no constructor in this class and it's being created by JVM when we load the class in JVM. so when class loader load the class, JVM creates the class class object for the respective class and you can access it using class name.
 
-##Fields 
+## Fields 
 
 ### How to access public, private and protected fields of a class?
 ```java
