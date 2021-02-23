@@ -45,5 +45,18 @@ for (Field field : s.getDeclaredFields()) {
    }
 ```
 
+### Program to get getter and setter methods in a class?
 
+### Different ways to create object in java?
+
+```java
+       //Creating instance default constructor
+        SameThing sm1 = (SameThing) c.newInstance();
+        System.out.println(sm1.nameT);
+
+        //Creating instance constructor with arguments
+        Constructor cons = c.getConstructor(String.class);
+        SameThing sm2= (SameThing) cons.newInstance("HELLO");
+        System.out.println(sm2.nameT);
+```
 
