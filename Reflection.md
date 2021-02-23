@@ -58,5 +58,11 @@ System.out.println(sm1.nameT);
 Constructor cons = c.getConstructor(String.class);
 SameThing sm2= (SameThing) cons.newInstance("HELLO");
 System.out.println(sm2.nameT);
+
+//Creating instance from private constructor
+Constructor c2 = c.getDeclaredConstructor(Integer.class);
+c2.setAccessible(true);
+SameThing sm3= (SameThing) c2.newInstance(12);
+System.out.println(sm3.idT);
 ```
 
