@@ -45,7 +45,6 @@ for (Field field : s.getDeclaredFields()) {
    }
 ```
 
-### Program to get getter and setter methods in a class?
 
 ### Different ways to create object in java?
 
@@ -65,4 +64,5 @@ c2.setAccessible(true);
 SameThing sm3= (SameThing) c2.newInstance(12);
 System.out.println(sm3.idT);
 ```
-
+### Program to get getter and setter methods in a class?
+### How to create object of a generic class?
