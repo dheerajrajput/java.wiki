@@ -28,3 +28,5 @@ If we are writing a clone method in a child class, e.g. Person, then all of its 
 
 ### why clone for arrays are preferable?
 
+### cloning and generics
+
