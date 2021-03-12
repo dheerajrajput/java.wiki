@@ -9,9 +9,9 @@
 
   > issues with the inheritance.
 
-  > final variable :  after calling the super.clone method you cannot update the the mutable final variable. 
+  > final variable :  We can not manipulate final fields in Object.clone() because final fields can only be changed through constructors. 
 
-  > throws checked exception : clone method returns the checked exception that you need to handle explictlly.
+  > throws checked exception : clone method returns the checked exception that you need to handle explictly.
 
   > you don't have to cast from Object class to required class : This is self explanatory.
 
