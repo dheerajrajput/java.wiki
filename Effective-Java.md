@@ -3,7 +3,7 @@
 
 ### Creating and destroying Objects
 
-* Static factor methods instead of constructors :
+* Static factory methods instead of constructors :
 
   Pros and cons:
     - Can return object of sub type and you cannot return object of sub type from the constructor(tested)
