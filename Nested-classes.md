@@ -1,5 +1,7 @@
 #### Nested classes
 
+Class within a class is called nested class
+
 There are two type of nested classes in java.
 
 - Static Nested class
@@ -14,7 +16,9 @@ Inner class can access non static member of outer class.
 
 #### Advantages :
  Increase encapsulation
+ It is a way of logically grouping classes that are only used in one place
+ It can lead to more readable and maintainable code
 
 
 When to use Static nested class and Non Static Inner class?
-
+Can local inner class access property of 
