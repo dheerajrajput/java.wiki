@@ -4,3 +4,5 @@
 
 ### Singleton Pattern
 
+### Strategy Pattern
+
