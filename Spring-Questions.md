@@ -9,3 +9,5 @@
 For example, DispatcherServlet will look for @RequestMapping on classes that are annotated using @Controller but not with @Component.
 
 @Repository’s not only helping in annotation based configure but also catch Platform-specific exceptions and re-throw them as one of Spring’s unified unchecked exception.
+
+Their only difference comes in their purpose
