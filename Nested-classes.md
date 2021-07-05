@@ -15,3 +15,6 @@ Inner class can access non static member of outer class.
 #### Advantages :
  Increase encapsulation
 
+
+When to use Static nested class and Non Static Inner class?
+
