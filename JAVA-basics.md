@@ -7,6 +7,8 @@ What is the purpose of static in java?
 
 what is the purpose of final in java?
 
+Can we create objet of final or static class in java?
+
 
 
 
